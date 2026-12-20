@@ -1,6 +1,6 @@
 # Razer Synapse Revival
 
-A private, unofficial reconstruction of the look and basic features of **Razer Synapse 2.0** (2014) for older Razer mice
+A unofficial reconstruction of the look and basic features of **Razer Synapse 2.0** (2014) for older Razer mice
 (Abyssus 2014, DeathAdder 2013, Taipan, Orochi 2013, Imperator, Ouroboros, Mamba 2012, Naga, Naga Hex and others).
 It works offline: no login and no cloud sync. The address in the header (`razersynapserevival1@airo.pl`) is decoration only.
 
