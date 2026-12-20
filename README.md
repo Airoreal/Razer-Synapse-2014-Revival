@@ -70,22 +70,6 @@ Windows 7 SP1 requires installing .NET Framework 4.5 or newer manually (4.8 reco
 
 Settings and profiles: `%APPDATA%\Razer\SynapseRevival\settings.xml`, log: `synapse.log` in the same folder (both are kept after uninstalling).
 
-## Graphics
-
-- Mouse pictures: `Assets/devices/<key>.png` (keys are in the table). Missing ones fall back to `generic.png`. Only the Abyssus 2014 picture is included.
-- Menu next to the e-mail address → **Download original mouse images** downloads the official product pictures from `assets.razerzone.com`
-  to `%APPDATA%\Razer\SynapseRevival\Assets\devices` (internet required; it depends on the Razer server being available).
-  The images belong to Razer and are for personal use only. They are not included in this repository.
-- Your own graphics: put files with the same names in `%APPDATA%\Razer\SynapseRevival\Assets` (they take precedence over the installed `Assets` folder),
-  then choose **Reload graphics**. A photo with a white background can be turned into a transparent PNG with `tools/make_device_image.py`.
-- Full file list: [`Assets/README.txt`](Assets/README.txt). The Razer logo in the repository is a single-colour version from the `simple-icons` package.
-
-## Building from source (Linux)
-
-```sh
-sudo apt install mono-mcs mono-devel nsis
-./build.sh      # produces dist/RazerSynapse.exe and Setup.exe
-```
 
 Sources: C# (WinForms, .NET Framework 4.x) in `src/`, installer script in `installer/Setup.nsi`.
 
